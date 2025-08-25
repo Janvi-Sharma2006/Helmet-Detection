@@ -1,0 +1,48 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helmet Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">HelmTrack</div>
+            <ul>
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="{{ url_for('blog') }}">Blog</a></li>
+                <li><a href="{{ url_for('about') }}">About</a></li>
+           
+                <li><a href="{{ url_for('review') }}">Review</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Helmet Detection</h1>
+            <br>
+            <div class="content">
+                <img src="{{ url_for('static', filename='images/background (2).webp') }}" alt="Helmet Detection">
+                <div class="text">
+                    <h2>Micromobility Safety</h2>
+                    <br>
+                    <p>Micromobility safety is becoming a growing concern as more and more people switch from driving a car to riding shared scooters, bikes, motorcycles, and other forms of micromobility.
+                        Wearing a safety helmet is one of the most important factors to ensure the safety of riders. Our helmet detection technology reduces the concerns associated with micromobility safety. The system detects helmet wearing by scooter, motorcycle, and bike riders to decrease the probability of head injuries and increase safety for riders.</p>
+                   <br><br>
+                   <a href="{{ url_for('helmet') }}" class="button">Try it now!</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

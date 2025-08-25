@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review - HelmTrack</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">HelmTrack</div>
+            <ul>
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="{{ url_for('blog') }}">Blog</a></li>
+                <li><a href="{{ url_for('about') }}">About</a></li>
+              
+                <li><a href="{{ url_for('review') }}" class="active">Review</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="review-section">
+           
+            <form id="reviewForm">
+                <fieldset>
+                    <legend>Share Your Feedback</legend>
+                    <br>
+                     <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+                   <br>
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <br>
+                    <label for="rating">Rating:</label>
+                    <select id="rating" name="rating" required>
+                        <option value="5">⭐⭐⭐⭐⭐ (Excellent)</option>
+                        <option value="4">⭐⭐⭐⭐ (Good)</option>
+                        <option value="3">⭐⭐⭐ (Average)</option>
+                        <option value="2">⭐⭐ (Poor)</option>
+                        <option value="1">⭐ (Very Bad)</option>
+                    </select>
+                   <br>
+                    <label for="message">Your Review:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your review here..." required></textarea>
+<br>
+                    <button type="submit">Submit Review</button>
+                </fieldset>
+            </form>
+
+            <p id="reviewMessage"></p>
+
+            <div id="reviews">
+                <h3>What People Say:</h3>
+                <div class="review-container">
+                    <ul id="reviewList"></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/review.js') }}"></script>
+</body>
+</html>

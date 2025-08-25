@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - HelmTrack</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="logo">HelmTrack</div>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('blog') }}">Blog</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('review') }}">Review</a></li>
+        </ul>
+    </nav>
+
+    <section class="about">
+        <div class="container">
+            <h1>About HelmTrack</h1>
+            <p>
+                HelmTrack is an advanced helmet detection system designed to improve road safety.
+                Using AI-powered image processing, the system detects whether a person is wearing a helmet
+                when riding a bike or scooter. The goal is to promote awareness and encourage the use of helmets
+                to prevent serious head injuries.
+            </p>
+            <p>
+                This project aims to contribute to traffic safety by reducing non-compliance with helmet laws
+                and encouraging responsible riding habits. It leverages computer vision and deep learning
+                to detect helmets in real time.
+            </p>
+        </div>
+    </section>
+
+</body>
+</html>
